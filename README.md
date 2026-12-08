@@ -16,7 +16,7 @@
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=tanuj-26heisnbrg&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=tanuj-26heisnbrg&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
